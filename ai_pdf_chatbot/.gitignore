@@ -1,0 +1,10 @@
+envName/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.sqlite3
+.vscode/
+*.env
+pdfs/
+media/

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My PDFs</title>
+</head>
+<body>
+   <h1>Uploaded PDFs</h1>
+
+<ul>
+    {% for pdf in pdfs %}
+        <li>
+            {{ pdf.name }} –
+            <a href="{% url 'pdfchat:chat' pdf.id %}">Chat</a>
+        </li>
+    {% endfor %}
+</ul>
+
+
+    <p><a href="{% url 'pdfchat:upload' %}">Upload new PDF</a></p>
+</body>
+</html>
